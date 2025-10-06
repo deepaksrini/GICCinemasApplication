@@ -1,0 +1,9 @@
+# Ignore debug symbols and binaries
+*.pdb
+*.dll
+dll/
+pdb/
+bin/
+debug/
+obj/
+TestResults/
